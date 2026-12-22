@@ -423,3 +423,19 @@ svg .progress-bar {
     stroke: #009691;
     transition: stroke-dashoffset 0 ease-in-out;
 }
+
+svg .progress-checkmark {
+    fill: none;
+    stroke: #009691;
+    stroke-width: 4px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0;
+    transform: rotate(90deg);
+    transform-origin: 20px 20px;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.progress_container.is-complete svg .progress-checkmark {
+    opacity: 1;
+}
