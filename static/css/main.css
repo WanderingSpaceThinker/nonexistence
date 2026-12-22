@@ -285,6 +285,11 @@ footer {
 
 
 /** Custom **/
+.post-content.well .post p,
+.post-content.well .post li {
+    font-weight: 400;
+}
+
 .content img {
     margin-top: 2em;
     margin-left: auto;
@@ -438,4 +443,11 @@ svg .progress-checkmark {
 
 .progress_container.is-complete svg .progress-checkmark {
     opacity: 1;
+}
+
+.footnotes {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+    font-size: 0.9em;
 }
